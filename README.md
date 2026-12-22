@@ -1,6 +1,6 @@
 # UX PILOT — AI-Powered UI/UX Generation Platform
 
-> **Case study.** The production code is private under NDA, so this repo documents what I work on and how. Happy to walk through the details on a call.
+> **Case study.** The production code is private under NDA, so this repo documents what I worked on and how. Happy to walk through the details on a call.
 
 ## What is UX PILOT?
 
@@ -8,11 +8,11 @@ UX PILOT is an AI-powered platform that generates UI/UX designs from natural-lan
 
 ## My role
 
-**Senior Full Stack Engineer at Ahoy Solutions** · July 2022 – Present
+**Senior Software Engineer at AHOY Tech**
 
-I work on the backend systems that power AI-driven UI generation and the automated workflows around it.
+I worked on the backend systems that power AI-driven UI generation and the automated workflows around it.
 
-## What I work on
+## What I worked on
 
 - **Backend systems for AI-driven UI generation:** taking a user's prompt through LLM calls to structured, render-ready output
 - **External API integrations** and managing the data flow between AI models and the frontend application
